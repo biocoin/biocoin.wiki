@@ -1,3 +1,4 @@
-How to build BIOCOIN
+**Ubuntu 18.04 LTS**
+***
 
 
