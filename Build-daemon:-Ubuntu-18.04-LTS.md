@@ -1,4 +1,4 @@
-__**dependencies**__
+**DEPENDENCIES**
 
 sudo apt install make  
 sudo apt install g++  
@@ -12,16 +12,16 @@ sudo apt install libboost-filesystem-dev
 sudo apt install libboost-thread-dev  
 sudo apt install libboost-program-options-dev  
 
-**goto source directory**
+**Goto source directory**
 
 cd src
 
-**make daemon**
+**Make daemon**
 
 make -f makefile.unix
 
-**copy daemon (BoiCoind) to bin folder**
+**Copy daemon binary (BoiCoind) to user bin folder**
 
 sudo cp ./BioCoind /usr/bin/
 
-**now sudo BioCoind and BioCoin.conf will be auto created in ~/.BioCoin/ folder**
+**Now sudo BioCoind and BioCoin.conf will be auto created in ~/.BioCoin/ folder**
