@@ -1,4 +1,4 @@
-**dependencies**
+__**dependencies**__
 
 sudo apt install make  
 sudo apt install g++  
